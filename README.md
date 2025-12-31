@@ -262,4 +262,4 @@ For issues and questions:
 
 This idea is meant to slow down bruteforce attack and to render data useless in case of data breach, you will need your own algorithm and this is experimental and educational purpose.
 
-Author: Conscience Ekhomwandolor
+Made by Conscience Ekhomwandolor with [tap_drf](https://github.com/razielapps/tap_drf)
